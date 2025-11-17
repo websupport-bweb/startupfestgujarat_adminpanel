@@ -27,6 +27,7 @@ import FaqMaster from "../pages/FAQMaster/FaqMaster";
 import Visitor from "../pages/Master/Visitor";
 import AwardCategory from "../pages/Category/AwardCategory";
 import StartupCMS from "../pages/StartupCMS/StartupCMS";
+import MediaAndRecognition from "../pages/MediaAndRecognition/MediaAndRecognition";
 
 const authProtectedRoutes = [
   // { path: "/dashboard", component: <DashboardCrm /> },
@@ -59,6 +60,7 @@ const authProtectedRoutes = [
   { path: "/notification-setup", component: <NotificationSetup /> },
   { path: "/faq-master", component: <FaqMaster /> },
   { path: "/startup-cms", component: <StartupCMS /> },
+  { path: "/media-and-recognition", component: <MediaAndRecognition /> },
 
 
   {
