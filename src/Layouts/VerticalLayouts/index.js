@@ -259,6 +259,11 @@ const VerticalLayout = (props) => {
                 Media and Recognition
               </Link>
             </li>
+            <li className="nav-item">
+              <Link to="/testimonial" className="nav-link">
+                Testimonial Master
+              </Link>
+            </li>
           </ul>
           {/* <ul className="nav nav-sm flex-column test">
             <li className="nav-item">
